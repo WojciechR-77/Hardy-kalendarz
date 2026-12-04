@@ -483,16 +483,16 @@ LOCATION:Hardy. Wyższa Forma\, ul. Nyska 59\, Wrocław
 END:VEVENT
 BEGIN:VEVENT
 UID:hardy-20261204@hardy-sync
-DTSTAMP:20261202T012502Z
+DTSTAMP:20261204T063854Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261205
-SUMMARY:🏋️ Hardy – ATHLETIC: KALISTENIKA\, LOWER BODY · BALANCE: JOINT BY JOINT
-DESCRIPTION:🏋️ ATHLETIC – KALISTENIKA (25 min\, SALA BASE)\nA) 4 rundy\, co 1:15 wykonaj kolejno:\n   A1 8-12 dip\n   A2 30-45s L-hang\n   A3 30-45s swisball leg curl\nB) EMOM · 8min\n   B1 8-20 push up\n   B2 30-40s swissball roll out\n\n🏋️ ATHLETIC – LOWER BODY (24 min)\nA) 4 rundy\, co 1:30 wykonaj kolejno:\n   A1 12-16 BB glute bridge [1s pause]\n   A2 16 b-stance DB's/KB's RDL\n   A3 30/30s side forearm plank\nB) Tabata · 8 rund (20s/10s)\n   B1 forearm plank leg lift\n\n🏋️ BALANCE – JOINT BY JOINT (45 min)\nA) Mobilizacja · 20min\n   A1 Stopa / staw skokowy\n   A2 Staw biodrowy\n   A3 Staw ramienny\n   A4 Odcinek piersiowy kręgosłupa\n   A5 Odcinek szyjny kręgosłupa\nB) Stabilizacja · 20min\n   B1 Staw kolanowy\n   B2 Staw biodrowy\n   B3 Odcinek lędźwiowy kręgosłupa\n   B4 Staw ramienny\n   B5 Koordynacja całego ciała\nC) Wyciszenie · 5min\n   C1 Ćwiczenia oddechowe
+SUMMARY:🏋️ Hardy – ATHLETIC: KALISTENIKA\, LOWER BODY · SPEED: HYROX · BALANCE: JOINT BY JOINT
+DESCRIPTION:🏋️ ATHLETIC – KALISTENIKA (25 min\, SALA BASE)\nA) 4 rundy\, co 1:15 wykonaj kolejno:\n   A1 8-12 dip\n   A2 30-45s L-hang\n   A3 30-45s swisball leg curl\nB) EMOM · 8min\n   B1 8-20 push up\n   B2 30-40s swissball roll out\n\n🏋️ ATHLETIC – LOWER BODY (24 min)\nA) 4 rundy\, co 1:30 wykonaj kolejno:\n   A1 12-16 BB glute bridge [1s pause]\n   A2 16 b-stance DB's/KB's RDL\n   A3 30/30s side forearm plank\nB) Tabata · 8 rund (20s/10s)\n   B1 forearm plank leg lift\n\n🏋️ SPEED – HYROX (43 min)\nA) EMOM · 20 min\n   A1 -30s ROW (RPE 9)\n   A2 10-12 K2E\n   A3 40s Db snatch\n   A4 10-20 HR push up\nB) 2 rundy: 3min Team work/ 30s off\n   B1 SKI\n   B2 burpee broad jump\n   B3 wall ball\n\n🏋️ BALANCE – JOINT BY JOINT (45 min)\nA) Mobilizacja · 20min\n   A1 Stopa / staw skokowy\n   A2 Staw biodrowy\n   A3 Staw ramienny\n   A4 Odcinek piersiowy kręgosłupa\n   A5 Odcinek szyjny kręgosłupa\nB) Stabilizacja · 20min\n   B1 Staw kolanowy\n   B2 Staw biodrowy\n   B3 Odcinek lędźwiowy kręgosłupa\n   B4 Staw ramienny\n   B5 Koordynacja całego ciała\nC) Wyciszenie · 5min\n   C1 Ćwiczenia oddechowe
 LOCATION:Hardy. Wyższa Forma\, ul. Nyska 59\, Wrocław
 END:VEVENT
 BEGIN:VEVENT
 UID:hardy-20261205@hardy-sync
-DTSTAMP:20261202T012502Z
+DTSTAMP:20261204T063854Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261206
 SUMMARY:🏋️ Hardy – ATHLETIC: FBB · SPEED: ENDURANCE
@@ -501,7 +501,7 @@ LOCATION:Hardy. Wyższa Forma\, ul. Nyska 59\, Wrocław
 END:VEVENT
 BEGIN:VEVENT
 UID:hardy-20261206@hardy-sync
-DTSTAMP:20261202T012502Z
+DTSTAMP:20261204T063854Z
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
 SUMMARY:🏋️ Hardy – SPEED: ENDURANCE
@@ -510,7 +510,7 @@ LOCATION:Hardy. Wyższa Forma\, ul. Nyska 59\, Wrocław
 END:VEVENT
 BEGIN:VEVENT
 UID:hardy-20261207@hardy-sync
-DTSTAMP:20261202T012502Z
+DTSTAMP:20261204T063854Z
 DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20261208
 SUMMARY:🏋️ Hardy – ATHLETIC: CORE\, FBB · SPEED: CONDITIONING\, HYROX · BALANCE: JOINT BY JOINT\, ZDROWY KRĘGOSŁUP
@@ -519,7 +519,7 @@ LOCATION:Hardy. Wyższa Forma\, ul. Nyska 59\, Wrocław
 END:VEVENT
 BEGIN:VEVENT
 UID:hardy-20261208@hardy-sync
-DTSTAMP:20261202T012502Z
+DTSTAMP:20261204T063854Z
 DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20261209
 SUMMARY:🏋️ Hardy – ATHLETIC: FBB\, KALISTENIKA\, MAXY · SPEED: ENDURANCE · BALANCE: PILATES
@@ -528,7 +528,7 @@ LOCATION:Hardy. Wyższa Forma\, ul. Nyska 59\, Wrocław
 END:VEVENT
 BEGIN:VEVENT
 UID:hardy-20261209@hardy-sync
-DTSTAMP:20261202T012502Z
+DTSTAMP:20261204T063854Z
 DTSTART;VALUE=DATE:20261209
 DTEND;VALUE=DATE:20261210
 SUMMARY:🏋️ Hardy – ATHLETIC: CORE\, MAXY\, STRENGTH · SPEED: CONDITIONING\, HYROX · BALANCE: JOINT BY JOINT\, PILATES
@@ -537,7 +537,7 @@ LOCATION:Hardy. Wyższa Forma\, ul. Nyska 59\, Wrocław
 END:VEVENT
 BEGIN:VEVENT
 UID:hardy-20261210@hardy-sync
-DTSTAMP:20261202T012502Z
+DTSTAMP:20261204T063854Z
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261211
 SUMMARY:🏋️ Hardy – ATHLETIC: CORE\, MAXY\, STRENGTH · SPEED: ENDURANCE · BALANCE: POWER FLOW\, ZDROWY KRĘGOSŁUP
@@ -546,7 +546,7 @@ LOCATION:Hardy. Wyższa Forma\, ul. Nyska 59\, Wrocław
 END:VEVENT
 BEGIN:VEVENT
 UID:hardy-20261211@hardy-sync
-DTSTAMP:20261202T012502Z
+DTSTAMP:20261204T063854Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
 SUMMARY:🏋️ Hardy – ATHLETIC: KALISTENIKA\, UPPER BODY · BALANCE: JOINT BY JOINT
@@ -555,11 +555,56 @@ LOCATION:Hardy. Wyższa Forma\, ul. Nyska 59\, Wrocław
 END:VEVENT
 BEGIN:VEVENT
 UID:hardy-20261212@hardy-sync
-DTSTAMP:20261202T012502Z
+DTSTAMP:20261204T063854Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
 SUMMARY:🏋️ Hardy – ATHLETIC: STRENGTH · SPEED: ENDURANCE
 DESCRIPTION:🏋️ ATHLETIC – STRENGTH (21 min)\nA) Co 2\,5 minuty wykonaj parę ćwiczeń · 4 rundy\n   A1 20-30 swing\n   A2 12-16 weighted push up\nB) Co 2\,5 minuty wykonaj parę ćwiczeń · 4 rundy\n   B1 6-8 BB OHP\n   B2 20 miniband fire hydrant\n\n🏋️ SPEED – ENDURANCE (24 min)\nA) EMOM · 15 min\n   A1 6-12 T2B\n   A2 12-20 DB's swing\n   A3 6/10/15 decline push up *\nB) 4 rundy: 40s WORK/20s REST\n   B1 20/20s one arm triceps ext.\n   B2 swiss leg curl
+LOCATION:Hardy. Wyższa Forma\, ul. Nyska 59\, Wrocław
+END:VEVENT
+BEGIN:VEVENT
+UID:hardy-20261214@hardy-sync
+DTSTAMP:20261204T063854Z
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261215
+SUMMARY:🏋️ Hardy – ATHLETIC: CORE\, STRENGTH · SPEED: ENDURANCE\, HYROX · BALANCE: JOINT BY JOINT\, ZDROWY KRĘGOSŁUP
+DESCRIPTION:🏋️ ATHLETIC – CORE (30 min\, SALA BASE)\nA) Stabilizacja głęboka · 2 rundy\n   A1 60s Weighted deadbug\n   A2 45-60s Quadruped to push up plank\n   A3 30/30s Weighted side forearm plank\nB) EMOM · 9min\n   B1 8-12 TTB\n   B2 30-45s hollow rock\n   B3 30s ring body saw\nC) Tabata · 4min\n   C1 Side forearm plank leg lift\n\n🏋️ ATHLETIC – STRENGTH (21 min)\nA) 4 rundy\, co 2.5min wykonaj parę ćwiczeń:\n   A1 10-12 BB glute bridge [1s pasue]\n   A2 12 DB's lateral raises\nB) 4 rundy\, co 2.5min wykonaj parę ćwiczeń:\n   B1 10-12 incline DB's bench press\n   B2 12 KB's RDL\n\n🏋️ SPEED – ENDURANCE (21 min)\nA) EMOM · 15 min\n   A1 30-40s swissball stir the pot\n   A2 10 DB snatch + 10 DB push press\n   A3 6/12/18 box jump\nB) Tabata · 10 x 20s WORK / 10s REST\n   B1 push up\n   B2 hollow\n\n🏋️ SPEED – HYROX (26 min)\nA) Work · 3 rundy\, co 2 min wykonaj:\n   A1 50 push up\n   A2 40 box jump\n   A3 50 DB snatch\nB) Tabata · x 2\n   B1 burpee\n   B2 hollow\n\n🏋️ BALANCE – JOINT BY JOINT (45 min)\nA) Mobilizacja · 20min\n   A1 Stopa / staw skokowy\n   A2 Staw biodrowy\n   A3 Staw ramienny\n   A4 Odcinek piersiowy kręgosłupa\n   A5 Odcinek szyjny kręgosłupa\nB) Stabilizacja · 20min\n   B1 Staw kolanowy\n   B2 Staw biodrowy\n   B3 Odcinek lędźwiowy kręgosłupa\n   B4 Staw ramienny\n   B5 Koordynacja całego ciała\nC) Wyciszenie · 5min\n   C1 Ćwiczenia oddechowe\n\n🏋️ BALANCE – ZDROWY KRĘGOSŁUP (45 min)\nA) Mobilizacja · 10min\n   A1 Mięśnie pośladkowe\n   A2 Mięśnie kulszowo-goleniowe\n   A3 Zginacze bioder\n   A4 Odcinek piersiowy kręgosłupa\n   A5 Odcinek szyjny kręgosłupa\nB) Oddech · 5 min\n   B1 Nauka oddechu dolnożebrowego\n   B2 Aktywacja głębokich mięśni brzucha\nC) Wzmacnianie · 30min\n   C1 Mięśnie głębokie brzucha\n   C2 Mięśnie grzbietu\n   C3 Mięśnie pośladkowe\n   C4 Mięśnie stabilizujące staw ramienny\n   C5 Stabilizacja centralna
+LOCATION:Hardy. Wyższa Forma\, ul. Nyska 59\, Wrocław
+END:VEVENT
+BEGIN:VEVENT
+UID:hardy-20261215@hardy-sync
+DTSTAMP:20261204T063854Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:🏋️ Hardy – ATHLETIC: FBB\, KALISTENIKA · SPEED: CONDITIONING · BALANCE: PILATES
+DESCRIPTION:🏋️ ATHLETIC – FBB (22 min)\nA) 4 rundy\, co 1:30 wykonaj:\n   A1 8-10 BB back squat [2s ecc]\n   A2 16-20 KB's gorilla row\nB) EMOM · 8min\n   B1 10-12 ring facepull [2s ecc]\n   B2 12-16 KB's crossback lunge\n\n🏋️ ATHLETIC – KALISTENIKA (25 min\, SALA BASE)\nA) Piramida · 20min (10' up/ 10' down)\n   A1 1-2-3.. chin up / ring row\n   A2 2-4-6.. lunge\n   A3 3-6-9...tuck-up\nB) Tabata · 8 rund (20s/10s)\n   B1 ring/TRX biceps curl\n   B2 forearm plank triceps extension\n\n🏋️ SPEED – CONDITIONING (25 min)\nA) EMOM · 12 min\n   A1 40s BIKE @ RPE 8\n   A2 12-16 slam ball box step\nB) EMOM · 12 min\n   B1 40s ROW @ RPE 8\n   B2 16 TRX row\n\n🏋️ BALANCE – PILATES (45 min)\nA) Mobilizacja · 5-7 min\n   A1 Pobudzenie i mobilty całego ciała\nB) Oddech · 3 min\n   B1 Nauka oddechu dolnożebrowego\n   B2 Aktywacja głębokich mięśni brzucha\nC) Wzmacnianie · 35 min\n   C1 Budowanie świadomości ciała\n   C2 Wzmocnienie mięśni stabilizacyjnych\n   C3 Mobilizacja napiętych struktur\n   C4 Integracja ruchu z oddechem\n   C5 Wyciszenie i relaks
+LOCATION:Hardy. Wyższa Forma\, ul. Nyska 59\, Wrocław
+END:VEVENT
+BEGIN:VEVENT
+UID:hardy-20261216@hardy-sync
+DTSTAMP:20261204T063854Z
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20261217
+SUMMARY:🏋️ Hardy – ATHLETIC: CORE\, FBB\, KALISTENIKA · BALANCE: JOINT BY JOINT\, PILATES
+DESCRIPTION:🏋️ ATHLETIC – CORE (30 min\, SALA BASE)\nA) Stabilizacja głęboka · 2 rundy\n   A1 60s pasued deadbug\n   A2 30/30s bridge with leg drop\n   A3 45-60s forearm plank\nB) EMOM · 9min\n   B1 30-45s push up plank drag in\n   B2 30-45s bicycle crunch\n   B3 30-45s Ring support hold\nC) Tabata · 4min\n   C1 DB woodchopper\n\n🏋️ ATHLETIC – FBB (22 min)\nA) 4 rundy\, co 1:30 wykonaj:\n   A1 10-12 BB OHP [2s ecc]\n   A2 10-12 BB RDL [2s ecc]\nB) EMOM · 8min\n   B1 8-12 ring push up [2s ecc]\n   B2 45 monster walk\n\n🏋️ ATHLETIC – KALISTENIKA (23 min\, SALA SPEED)\nA) 4 rundy\, co 1:15 wykonaj:\n   A1 6-10 hand stand push up\n   A2 8-16 K2E\n   A3 16-20 ball single leg glute bridge\nB) Work · 7min\n   B1 10 push up\n   B2 12 forearm crunch\n   B3 14 reverse crunch\n\n🏋️ BALANCE – JOINT BY JOINT (45 min)\nA) Mobilizacja · 20min\n   A1 Stopa / staw skokowy\n   A2 Staw biodrowy\n   A3 Staw ramienny\n   A4 Odcinek piersiowy kręgosłupa\n   A5 Odcinek szyjny kręgosłupa\nB) Stabilizacja · 20min\n   B1 Staw kolanowy\n   B2 Staw biodrowy\n   B3 Odcinek lędźwiowy kręgosłupa\n   B4 Staw ramienny\n   B5 Koordynacja całego ciała\nC) Wyciszenie · 5min\n   C1 Ćwiczenia oddechowe\n\n🏋️ BALANCE – PILATES (45 min)\nA) Mobilizacja · 5-7 min\n   A1 Pobudzenie i mobilty całego ciała\nB) Oddech · 3 min\n   B1 Nauka oddechu dolnożebrowego\n   B2 Aktywacja głębokich mięśni brzucha\nC) Wzmacnianie · 35 min\n   C1 Budowanie świadomości ciała\n   C2 Wzmocnienie mięśni stabilizacyjnych\n   C3 Mobilizacja napiętych struktur\n   C4 Integracja ruchu z oddechem\n   C5 Wyciszenie i relaks
+LOCATION:Hardy. Wyższa Forma\, ul. Nyska 59\, Wrocław
+END:VEVENT
+BEGIN:VEVENT
+UID:hardy-20261217@hardy-sync
+DTSTAMP:20261204T063854Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
+SUMMARY:🏋️ Hardy – ATHLETIC: CORE\, STRENGTH · BALANCE: POWER FLOW\, ZDROWY KRĘGOSŁUP
+DESCRIPTION:🏋️ ATHLETIC – CORE (30 min\, SALA BASE)\nA) Stabilizacja głęboka · 2 rundy\n   A1 3x15s Quadruped hover\n   A2 45s Double leg deadbug\n   A3 30/30s Side forearm plank rotations\nB) Tabata · 4min\n   B1 Bicycle crunch\nC) EMOM · 9min\n   C1 6/6 One arm TRX row\n   C2 30-45s Swisball stir the pot\n   C3 30-45s Push up plank shoulder taps\n\n🏋️ ATHLETIC – STRENGTH (21 min)\nA) 4 rundy\, co 2.5min wykonaj parę ćwiczeń:\n   A1 5-8 weighted chin up\n   A2 24 weighted calf raises\nB) 4 rundy\, co 2.5min wykonaj parę ćwiczeń:\n   B1 16 KB's bulgarian squat\n   B2 10 DB pullover\n\n🏋️ BALANCE – POWER FLOW (45 min)\nA) Mobilizacja · 5min\n   A1 Pobudzenie i mobilty całego ciała\nB) Rundy · 35min\n   B1 Dynamiczne sekwencje ruchowe\n   B2 Płynne przejścia między pozycjami\n   B3 Ćwiczenia poprawiające sprężystość\n   B4 Wielokierunkowe wzorce ruchowe\nC) Wyciszenie · 5min\n   C1 Ćwiczenia oddechowe / rollowanie\n\n🏋️ BALANCE – ZDROWY KRĘGOSŁUP (45 min)\nA) Mobilizacja · 10min\n   A1 Mięśnie pośladkowe\n   A2 Mięśnie kulszowo-goleniowe\n   A3 Zginacze bioder\n   A4 Odcinek piersiowy kręgosłupa\n   A5 Odcinek szyjny kręgosłupa\nB) Oddech · 5 min\n   B1 Nauka oddechu dolnożebrowego\n   B2 Aktywacja głębokich mięśni brzucha\nC) Wzmacnianie · 30min\n   C1 Mięśnie głębokie brzucha\n   C2 Mięśnie grzbietu\n   C3 Mięśnie pośladkowe\n   C4 Mięśnie stabilizujące staw ramienny\n   C5 Stabilizacja centralna
+LOCATION:Hardy. Wyższa Forma\, ul. Nyska 59\, Wrocław
+END:VEVENT
+BEGIN:VEVENT
+UID:hardy-20261218@hardy-sync
+DTSTAMP:20261204T063854Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:🏋️ Hardy – ATHLETIC: KALISTENIKA\, UPPER BODY · BALANCE: JOINT BY JOINT
+DESCRIPTION:🏋️ ATHLETIC – KALISTENIKA (24 min\, SALA BASE)\nA) 3 rundy\, co 1:15 wykonaj:\n   A1 6-12 dip\n   A2 30-45s hollow flutter kicks\nB) EMOM · 8min\n   B1 30-40s active hang\n   B2 8-16 diamond push up\nC) EMOM · 6min\n   C1 12-16 ring/TRX triceps extension\n   C2 12-16 powerband biceps curl\n\n🏋️ ATHLETIC – UPPER BODY (25 min)\nA) 5 rund\, co 1:15 wykonaj kolejno:\n   A1 10 BB bench press\n   A2 10 DB's OHP\n   A3 30-45s hollow hold\nB) Tabata · DB's biceps curl\n   B1 push up plank\n\n🏋️ BALANCE – JOINT BY JOINT (45 min)\nA) Mobilizacja · 20min\n   A1 Stopa / staw skokowy\n   A2 Staw biodrowy\n   A3 Staw ramienny\n   A4 Odcinek piersiowy kręgosłupa\n   A5 Odcinek szyjny kręgosłupa\nB) Stabilizacja · 20min\n   B1 Staw kolanowy\n   B2 Staw biodrowy\n   B3 Odcinek lędźwiowy kręgosłupa\n   B4 Staw ramienny\n   B5 Koordynacja całego ciała\nC) Wyciszenie · 5min\n   C1 Ćwiczenia oddechowe
 LOCATION:Hardy. Wyższa Forma\, ul. Nyska 59\, Wrocław
 END:VEVENT
 END:VCALENDAR
