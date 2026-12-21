@@ -5,24 +5,6 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Hardy – Plan treningowy
 BEGIN:VEVENT
-UID:hardy-20261020@hardy-sync
-DTSTAMP:20261023T110745Z
-DTSTART;VALUE=DATE:20261020
-DTEND;VALUE=DATE:20261021
-SUMMARY:🏋️ Hardy – Conditioning\, Functional Body Building\, Functional Body Building - Beginners\, Calisthenics
-DESCRIPTION:🏋️ Conditioning\nĆwiczenia: cal ROW, goblet squat, slam ball box step, DU (skakanka)\nMetoda: 2 x EMOM\nCzas: 21 min\n\n🏋️ Functional Body Building\nĆwiczenia: chin up, weighted bulgarian squat, ring row, goblet squat\nMetoda: 4 rundy, co 1,5 min + 8 min EMOM\nCzas: 22 min\n\n🏋️ Functional Body Building - Beginners\nĆwiczenia: chin up, weighted bulgarian squat, ring row, goblet squat\nMetoda: 3 rundy, co 1,5 min + 8 min EMOM\nCzas: 19 min\n\n🏋️ Calisthenics\nĆwiczenia: chin up, squat, reverse crunch, slow rotational climbers, ring biceps curl, forearm plank\nMetoda: 20 min EMOM + TABATA\nCzas: 25 min
-LOCATION:Hardy. Wyższa Forma\, ul. Nyska 59\, Wrocław
-END:VEVENT
-BEGIN:VEVENT
-UID:hardy-20261021@hardy-sync
-DTSTAMP:20261023T110745Z
-DTSTART;VALUE=DATE:20261021
-DTEND;VALUE=DATE:20261022
-SUMMARY:🏋️ Hardy – Endurance\, Functional Body Building\, HYROX\, Core
-DESCRIPTION:🏋️ Endurance\nĆwiczenia: push up, slam ball lift, push up plank drag in, one arm DB push press, V-UP\nMetoda: 15 min EMOM + 5 min WORK\nCzas: 21 min\n\n🏋️ Functional Body Building\nĆwiczenia: BB OHP, BB RDL, ring push up, weighted cossack squat\nMetoda: 4 rundy, co 1,5 min + 8 min EMOM\nCzas: 22 min\n\n🏋️ HYROX\nĆwiczenia: 20 V-UP + max SKI/ROW, 20 slam ball lift + max box jump, 20 push up plank drag in + max burpee\nMetoda: 4 rundy: 2 min WORK/30s REST\nCzas: 30 min\n\n🏋️ Core\nĆwiczenia: push up plank to quadruped, double leg deadbug, side plank rotations, miniband hanging climbers, pullover crunch, single leg RDL, pallof rotation\nMetoda: stabilizacja głęboka + 16 min EMOM
-LOCATION:Hardy. Wyższa Forma\, ul. Nyska 59\, Wrocław
-END:VEVENT
-BEGIN:VEVENT
 UID:hardy-20261022@hardy-sync
 DTSTAMP:20261023T110745Z
 DTSTART;VALUE=DATE:20261022
@@ -555,7 +537,7 @@ LOCATION:Hardy. Wyższa Forma\, ul. Nyska 59\, Wrocław
 END:VEVENT
 BEGIN:VEVENT
 UID:hardy-20261221@hardy-sync
-DTSTAMP:20261219T113505Z
+DTSTAMP:20261221T142701Z
 DTSTART;VALUE=DATE:20261221
 DTEND;VALUE=DATE:20261222
 SUMMARY:🏋️ Hardy – ATHLETIC: SLED WORKOUT\, STRENGTH · SPEED: ENDURANCE\, HYROX · BALANCE: ZDROWY KRĘGOSŁUP
@@ -564,7 +546,7 @@ LOCATION:Hardy. Wyższa Forma\, ul. Nyska 59\, Wrocław
 END:VEVENT
 BEGIN:VEVENT
 UID:hardy-20261222@hardy-sync
-DTSTAMP:20261219T113505Z
+DTSTAMP:20261221T142701Z
 DTSTART;VALUE=DATE:20261222
 DTEND;VALUE=DATE:20261223
 SUMMARY:🏋️ Hardy – ATHLETIC: KALISTENIKA\, STRENGTH · SPEED: CONDITIONING · BALANCE: PILATES\, POWER FLOW
@@ -573,7 +555,7 @@ LOCATION:Hardy. Wyższa Forma\, ul. Nyska 59\, Wrocław
 END:VEVENT
 BEGIN:VEVENT
 UID:hardy-20261223@hardy-sync
-DTSTAMP:20261219T113505Z
+DTSTAMP:20261221T142701Z
 DTSTART;VALUE=DATE:20261223
 DTEND;VALUE=DATE:20261224
 SUMMARY:🏋️ Hardy – ATHLETIC: CORE\, FBB\, KALISTENIKA · SPEED: ENDURANCE · BALANCE: JOINT BY JOINT
@@ -582,7 +564,7 @@ LOCATION:Hardy. Wyższa Forma\, ul. Nyska 59\, Wrocław
 END:VEVENT
 BEGIN:VEVENT
 UID:hardy-20261227@hardy-sync
-DTSTAMP:20261219T113505Z
+DTSTAMP:20261221T142701Z
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
 SUMMARY:🏋️ Hardy – ATHLETIC: FBB · SPEED: ENDURANCE
@@ -591,7 +573,7 @@ LOCATION:Hardy. Wyższa Forma\, ul. Nyska 59\, Wrocław
 END:VEVENT
 BEGIN:VEVENT
 UID:hardy-20261228@hardy-sync
-DTSTAMP:20261219T113505Z
+DTSTAMP:20261221T142701Z
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
 SUMMARY:🏋️ Hardy – ATHLETIC: CORE\, FBB · SPEED: CONDITIONING\, HYROX · BALANCE: ZDROWY KRĘGOSŁUP
@@ -600,7 +582,7 @@ LOCATION:Hardy. Wyższa Forma\, ul. Nyska 59\, Wrocław
 END:VEVENT
 BEGIN:VEVENT
 UID:hardy-20261229@hardy-sync
-DTSTAMP:20261219T113505Z
+DTSTAMP:20261221T142701Z
 DTSTART;VALUE=DATE:20261229
 DTEND;VALUE=DATE:20261230
 SUMMARY:🏋️ Hardy – ATHLETIC: KALISTENIKA\, STRENGTH · SPEED: ENDURANCE · BALANCE: PILATES\, POWER FLOW
@@ -609,7 +591,7 @@ LOCATION:Hardy. Wyższa Forma\, ul. Nyska 59\, Wrocław
 END:VEVENT
 BEGIN:VEVENT
 UID:hardy-20261230@hardy-sync
-DTSTAMP:20261219T113505Z
+DTSTAMP:20261221T142701Z
 DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20261231
 SUMMARY:🏋️ Hardy – ATHLETIC: CORE\, KALISTENIKA\, STRENGTH · SPEED: CONDITIONING · BALANCE: JOINT BY JOINT
@@ -618,7 +600,7 @@ LOCATION:Hardy. Wyższa Forma\, ul. Nyska 59\, Wrocław
 END:VEVENT
 BEGIN:VEVENT
 UID:hardy-20261231@hardy-sync
-DTSTAMP:20261219T113505Z
+DTSTAMP:20261221T142701Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:🏋️ Hardy – ATHLETIC: STRENGTH · SPEED: CONDITIONING · BALANCE: POWER FLOW\, ZDROWY KRĘGOSŁUP
@@ -627,11 +609,20 @@ LOCATION:Hardy. Wyższa Forma\, ul. Nyska 59\, Wrocław
 END:VEVENT
 BEGIN:VEVENT
 UID:hardy-20270102@hardy-sync
-DTSTAMP:20261219T113505Z
+DTSTAMP:20261221T142701Z
 DTSTART;VALUE=DATE:20270102
 DTEND;VALUE=DATE:20270103
 SUMMARY:🏋️ Hardy – ATHLETIC: FBB · SPEED: ENDURANCE · BALANCE: POWER FLOW\, ZDROWY KRĘGOSŁUP
 DESCRIPTION:🏋️ ATHLETIC – FBB (22 min)\nA) 4 rundy\, co 1:30 wykonaj:\n   A1 10 BB cyclist squat [3s ecc]\n   A2 12 DB pullover [3s ecc]\nB) 2x4min EMOM\n   B1 12 DB's biceps curl\n   B2 45s DB glute bridge\n\n🏋️ SPEED – ENDURANCE (25 min)\nA) EMOM · 12 min\n   A1 4 C2B / 8 pull up / 12 ring row\n   A2 16 DB's lunge\n   A3 20/20s side forearm plank\nB) Tabata · x 3\n   B1 1. ring/TRX biceps curl\n   B2 2. back lunge + high knee\n   B3 3. hollow hold\n\n🏋️ BALANCE – POWER FLOW (45 min)\nA) Mobilizacja · 5min\n   A1 Pobudzenie i mobilty całego ciała\nB) Rundy · 35min\n   B1 Dynamiczne sekwencje ruchowe\n   B2 Płynne przejścia między pozycjami\n   B3 Ćwiczenia poprawiające sprężystość\n   B4 Wielokierunkowe wzorce ruchowe\nC) Wyciszenie · 5min\n   C1 Ćwiczenia oddechowe / rollowanie\n\n🏋️ BALANCE – ZDROWY KRĘGOSŁUP (45 min)\nA) Mobilizacja · 10min\n   A1 Mięśnie pośladkowe\n   A2 Mięśnie kulszowo-goleniowe\n   A3 Zginacze bioder\n   A4 Odcinek piersiowy kręgosłupa\n   A5 Odcinek szyjny kręgosłupa\nB) Oddech · 5 min\n   B1 Nauka oddechu dolnożebrowego\n   B2 Aktywacja głębokich mięśni brzucha\nC) Wzmacnianie · 30min\n   C1 Mięśnie głębokie brzucha\n   C2 Mięśnie grzbietu\n   C3 Mięśnie pośladkowe\n   C4 Mięśnie stabilizujące staw ramienny\n   C5 Stabilizacja centralna
+LOCATION:Hardy. Wyższa Forma\, ul. Nyska 59\, Wrocław
+END:VEVENT
+BEGIN:VEVENT
+UID:hardy-20270103@hardy-sync
+DTSTAMP:20261221T142701Z
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+SUMMARY:🏋️ Hardy – SPEED: ENDURANCE
+DESCRIPTION:🏋️ SPEED – ENDURANCE (22 min\, SALA ATHLETIC)\nA) EMOM · 12 min\n   A1 12 DB's bench press\n   A2 20 swing\n   A3 30s reverse crunch\nB) Work · 8 min\n   B1 8/8 hang DB snatch\n   B2 6 burpee\nWYŻSZA FORMA. W SPORCIE I W ŻYCIU.\nTreningi dostępne do 4 stycznia.\nPLIKI COOKIE\nNiezbędne pliki cookie utrzymują działanie strony. Analityczne pokazują nam\, jak korzystasz ze strony\, a marketingowe pozwalają dopasować reklamy Hardego. Te dwa rodzaje włączymy tylko za Twoją zgodą. Zmienisz ją w każdej chwili w stopce: „Ustawienia cookies”. Polityka prywatności\nOdrzucam\nUstawienia\nAkceptuję wszystkie
 LOCATION:Hardy. Wyższa Forma\, ul. Nyska 59\, Wrocław
 END:VEVENT
 END:VCALENDAR
