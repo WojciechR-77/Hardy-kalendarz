@@ -5,24 +5,6 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Hardy – Plan treningowy
 BEGIN:VEVENT
-UID:hardy-20261024@hardy-sync
-DTSTAMP:20261023T155038Z
-DTSTART;VALUE=DATE:20261024
-DTEND;VALUE=DATE:20261025
-SUMMARY:🏋️ Hardy – ATHLETIC: FBB · SPEED: CONDITIONING
-DESCRIPTION:🏋️ ATHLETIC – FBB (22 min)\nA) 4 rundy\, co 1:30 wykonaj:\n   A1 10-12 BB cyclist squat [3s ecc]\n   A2 24 one arm DB row [2s ecc]\nB) EMOM · 8min\n   B1 10-12 ring facepull [2s ecc]\n   B2 12 weighted crossback lunge\n\n🏋️ SPEED – CONDITIONING (24 min)\nTabata · x 5\, rest 1 min\n   1 ROW\n   2 back lunge + biceps curl\n   3 box jump\n   4 AAB/bike ERG\n   5 push up plank drag in
-LOCATION:Hardy. Wyższa Forma\, ul. Nyska 59\, Wrocław
-END:VEVENT
-BEGIN:VEVENT
-UID:hardy-20261025@hardy-sync
-DTSTAMP:20261025T105214Z
-DTSTART;VALUE=DATE:20261025
-DTEND;VALUE=DATE:20261026
-SUMMARY:🏋️ Hardy – SPEED: ENDURANCE
-DESCRIPTION:🏋️ SPEED – ENDURANCE (20 min\, SALA ATHLETIC)\nA) EMOM · 12 min\n   A1 12 DB's bench press\n   A2 12-16 DB cossack squat\n   A3 30-45s hollow hold\nB) Work · 7 min\n   B1 15-20 swing\n   B2 12 forearm to push up plank
-LOCATION:Hardy. Wyższa Forma\, ul. Nyska 59\, Wrocław
-END:VEVENT
-BEGIN:VEVENT
 UID:hardy-20261026@hardy-sync
 DTSTAMP:20261025T105214Z
 DTSTART;VALUE=DATE:20261026
@@ -546,7 +528,7 @@ LOCATION:Hardy. Wyższa Forma\, ul. Nyska 59\, Wrocław
 END:VEVENT
 BEGIN:VEVENT
 UID:hardy-20261227@hardy-sync
-DTSTAMP:20261223T131254Z
+DTSTAMP:20261225T131039Z
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
 SUMMARY:🏋️ Hardy – ATHLETIC: FBB · SPEED: ENDURANCE
@@ -555,7 +537,7 @@ LOCATION:Hardy. Wyższa Forma\, ul. Nyska 59\, Wrocław
 END:VEVENT
 BEGIN:VEVENT
 UID:hardy-20261228@hardy-sync
-DTSTAMP:20261223T131254Z
+DTSTAMP:20261225T131039Z
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
 SUMMARY:🏋️ Hardy – ATHLETIC: CORE\, FBB · SPEED: CONDITIONING\, HYROX · BALANCE: ZDROWY KRĘGOSŁUP
@@ -564,7 +546,7 @@ LOCATION:Hardy. Wyższa Forma\, ul. Nyska 59\, Wrocław
 END:VEVENT
 BEGIN:VEVENT
 UID:hardy-20261229@hardy-sync
-DTSTAMP:20261223T131254Z
+DTSTAMP:20261225T131039Z
 DTSTART;VALUE=DATE:20261229
 DTEND;VALUE=DATE:20261230
 SUMMARY:🏋️ Hardy – ATHLETIC: KALISTENIKA\, STRENGTH · SPEED: ENDURANCE · BALANCE: PILATES\, POWER FLOW
@@ -573,7 +555,7 @@ LOCATION:Hardy. Wyższa Forma\, ul. Nyska 59\, Wrocław
 END:VEVENT
 BEGIN:VEVENT
 UID:hardy-20261230@hardy-sync
-DTSTAMP:20261223T131254Z
+DTSTAMP:20261225T131039Z
 DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20261231
 SUMMARY:🏋️ Hardy – ATHLETIC: CORE\, KALISTENIKA\, STRENGTH · SPEED: CONDITIONING · BALANCE: JOINT BY JOINT
@@ -582,7 +564,7 @@ LOCATION:Hardy. Wyższa Forma\, ul. Nyska 59\, Wrocław
 END:VEVENT
 BEGIN:VEVENT
 UID:hardy-20261231@hardy-sync
-DTSTAMP:20261223T131254Z
+DTSTAMP:20261225T131039Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:🏋️ Hardy – ATHLETIC: STRENGTH · SPEED: CONDITIONING · BALANCE: POWER FLOW\, ZDROWY KRĘGOSŁUP
@@ -591,7 +573,7 @@ LOCATION:Hardy. Wyższa Forma\, ul. Nyska 59\, Wrocław
 END:VEVENT
 BEGIN:VEVENT
 UID:hardy-20270102@hardy-sync
-DTSTAMP:20261223T131254Z
+DTSTAMP:20261225T131039Z
 DTSTART;VALUE=DATE:20270102
 DTEND;VALUE=DATE:20270103
 SUMMARY:🏋️ Hardy – ATHLETIC: FBB · SPEED: ENDURANCE · BALANCE: POWER FLOW\, ZDROWY KRĘGOSŁUP
@@ -600,11 +582,11 @@ LOCATION:Hardy. Wyższa Forma\, ul. Nyska 59\, Wrocław
 END:VEVENT
 BEGIN:VEVENT
 UID:hardy-20270103@hardy-sync
-DTSTAMP:20261223T131254Z
+DTSTAMP:20261225T131039Z
 DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270104
 SUMMARY:🏋️ Hardy – SPEED: ENDURANCE
-DESCRIPTION:🏋️ SPEED – ENDURANCE (22 min\, SALA ATHLETIC)\nA) EMOM · 12 min\n   A1 12 DB's bench press\n   A2 20 swing\n   A3 30s reverse crunch\nB) Work · 8 min\n   B1 8/8 hang DB snatch\n   B2 6 burpee\nWYŻSZA FORMA. W SPORCIE I W ŻYCIU.\nTreningi dostępne do 6 stycznia.\nPLIKI COOKIE\nNiezbędne pliki cookie utrzymują działanie strony. Analityczne pokazują nam\, jak korzystasz ze strony\, a marketingowe pozwalają dopasować reklamy Hardego. Te dwa rodzaje włączymy tylko za Twoją zgodą. Zmienisz ją w każdej chwili w stopce: „Ustawienia cookies”. Polityka prywatności\nOdrzucam\nUstawienia\nAkceptuję wszystkie
+DESCRIPTION:🏋️ SPEED – ENDURANCE (22 min\, SALA ATHLETIC)\nA) EMOM · 12 min\n   A1 12 DB's bench press\n   A2 20 swing\n   A3 30s reverse crunch\nB) Work · 8 min\n   B1 8/8 hang DB snatch\n   B2 6 burpee
 LOCATION:Hardy. Wyższa Forma\, ul. Nyska 59\, Wrocław
 END:VEVENT
 END:VCALENDAR
