@@ -5,24 +5,6 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Hardy – Plan treningowy
 BEGIN:VEVENT
-UID:hardy-20261028@hardy-sync
-DTSTAMP:20261027T114228Z
-DTSTART;VALUE=DATE:20261028
-DTEND;VALUE=DATE:20261029
-SUMMARY:🏋️ Hardy – ATHLETIC: CORE\, FBB · SPEED: ENDURANCE\, HYROX · BALANCE: JOINT BY JOINT
-DESCRIPTION:🏋️ ATHLETIC – CORE (30 min\, SALA BASE)\nA) Stabilizacja głęboka · 2 rundy\n   A1 Unilateral deadbug\n   A2 Push up plank\n   A3 Side forearm plank rotations\nB) 4 rundy: 40s ON /20s OFF\n   B1 single leg DB RDL to press\n   B2 DB woodchopper\n   B3 Leg lift over\n   B4 Reverse plank\n\n🏋️ ATHLETIC – FBB (22 min)\nA) 4 rundy\, co 1:30 wykonaj:\n   A1 16 BB split squat [2s ecc]\n   A2 16 KB gorilla row [2s ecc]\nB) EMOM · 8min\n   B1 12 ring biceps curl [2s ecc]\n   B2 12 DB cossack squat [2s ecc]\n\n🏋️ SPEED – ENDURANCE (24 min)\nEMOM · 20 min\n   1 10 chin up + 10s hold *\n   2 20/20s side forearm plank pulse\n   3 30-40s battle rope\n   4 6/12/18 box jump\n   5 * first chin up: band\n\n🏋️ SPEED – HYROX (23 min)\nA) EMOM · 16 min\n   A1 12/17 cal ROW\n   A2 10 chin up + 10s hold\n   A3 40s battle rope\n   A4 20 wall ball\nB) Rundy\n   B1 45s TRX crunch\n   B2 45s half down up broad jump\n\n🏋️ BALANCE – JOINT BY JOINT (40 min)\nA) Mobilizacja\n   A1 Staw skokowy\n   A2 Kręgosłup szyjny\n   A3 Staw biodrowy\nB) Mobilizacja\n   B1 Kręgosłup piersiowy\n   B2 Staw ramienny\n   B3 Koordynacja całego ciała
-LOCATION:Hardy. Wyższa Forma\, ul. Nyska 59\, Wrocław
-END:VEVENT
-BEGIN:VEVENT
-UID:hardy-20261029@hardy-sync
-DTSTAMP:20261029T122442Z
-DTSTART;VALUE=DATE:20261029
-DTEND;VALUE=DATE:20261030
-SUMMARY:🏋️ Hardy – ATHLETIC: CORE\, FBB · BALANCE: POWER FLOW\, ZDROWY KRĘGOSŁUP
-DESCRIPTION:🏋️ ATHLETIC – CORE (30 min\, SALA BASE)\nA) Stabilizacja głęboka · 2 rundy\n   A1 Weighted roll up\n   A2 Elevated bird dog\n   A3 Push up plank reaches\nB) 4 rundy: 40s ON /20s OFF\n   B1 K2E\n   B2 Slow rot. climbers\n   B3 DB halo\n   B4 Loaded reverse lunge\n\n🏋️ ATHLETIC – FBB (22 min)\nA) 4 rundy\, co 1:30 wykonaj:\n   A1 10-12 BB RDL [2s ecc]\n   A2 12 DB's bench press [2s ecc]\nB) EMOM · 8min\n   B1 8-12 K2E\n   B2 10-12 lateral raises [2s ecc]\n\n🏋️ BALANCE – POWER FLOW (35 min)\nA) Mobilizacja\n   A1 Mobilizacja barków\n   A2 Taśma tylna\n   A3 Mobilność bioder\n   A4 Kręgosłup piersiowy\n   A5 Nadgarstki\nB) Flow\n   B1 Stabilizacja tułowia\n   B2 Kontrola łopatek\n   B3 Mobilność bioder\n   B4 Równowaga jednonóż\n   B5 Wzmacnianie nóg\n\n🏋️ BALANCE – ZDROWY KRĘGOSŁUP (45 min)\nA) Mobilizacja · 12 min\n   A1 Mobilność bioder\n   A2 Mobilność kręgosłupa\n   A3 Klatka piersiowa\n   A4 Taśma tylna\n   A5 Oddech dolnożebrowy\nB) Wzmacnianie · 30 min\n   B1 Stabilizacja tułowia\n   B2 Wzmacnianie pośladków\n   B3 Kontrola łopatek\n   B4 Wzmacnianie barków\nC) Rolowanie · 3 min\n   C1 Mięśnie pleców
-LOCATION:Hardy. Wyższa Forma\, ul. Nyska 59\, Wrocław
-END:VEVENT
-BEGIN:VEVENT
 UID:hardy-20261030@hardy-sync
 DTSTAMP:20261029T122442Z
 DTSTART;VALUE=DATE:20261030
@@ -528,7 +510,7 @@ LOCATION:Hardy. Wyższa Forma\, ul. Nyska 59\, Wrocław
 END:VEVENT
 BEGIN:VEVENT
 UID:hardy-20261229@hardy-sync
-DTSTAMP:20261227T124534Z
+DTSTAMP:20261229T143906Z
 DTSTART;VALUE=DATE:20261229
 DTEND;VALUE=DATE:20261230
 SUMMARY:🏋️ Hardy – ATHLETIC: KALISTENIKA\, STRENGTH · SPEED: ENDURANCE · BALANCE: PILATES\, POWER FLOW
@@ -537,7 +519,7 @@ LOCATION:Hardy. Wyższa Forma\, ul. Nyska 59\, Wrocław
 END:VEVENT
 BEGIN:VEVENT
 UID:hardy-20261230@hardy-sync
-DTSTAMP:20261227T124534Z
+DTSTAMP:20261229T143906Z
 DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20261231
 SUMMARY:🏋️ Hardy – ATHLETIC: CORE\, KALISTENIKA\, STRENGTH · SPEED: CONDITIONING · BALANCE: JOINT BY JOINT
@@ -546,7 +528,7 @@ LOCATION:Hardy. Wyższa Forma\, ul. Nyska 59\, Wrocław
 END:VEVENT
 BEGIN:VEVENT
 UID:hardy-20261231@hardy-sync
-DTSTAMP:20261227T124534Z
+DTSTAMP:20261229T143906Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:🏋️ Hardy – ATHLETIC: STRENGTH · SPEED: CONDITIONING · BALANCE: POWER FLOW\, ZDROWY KRĘGOSŁUP
@@ -555,7 +537,7 @@ LOCATION:Hardy. Wyższa Forma\, ul. Nyska 59\, Wrocław
 END:VEVENT
 BEGIN:VEVENT
 UID:hardy-20270102@hardy-sync
-DTSTAMP:20261227T124534Z
+DTSTAMP:20261229T143906Z
 DTSTART;VALUE=DATE:20270102
 DTEND;VALUE=DATE:20270103
 SUMMARY:🏋️ Hardy – ATHLETIC: FBB · SPEED: ENDURANCE · BALANCE: POWER FLOW\, ZDROWY KRĘGOSŁUP
@@ -564,11 +546,38 @@ LOCATION:Hardy. Wyższa Forma\, ul. Nyska 59\, Wrocław
 END:VEVENT
 BEGIN:VEVENT
 UID:hardy-20270103@hardy-sync
-DTSTAMP:20261227T124534Z
+DTSTAMP:20261229T143906Z
 DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270104
 SUMMARY:🏋️ Hardy – SPEED: ENDURANCE
 DESCRIPTION:🏋️ SPEED – ENDURANCE (22 min\, SALA ATHLETIC)\nA) EMOM · 12 min\n   A1 12 DB's bench press\n   A2 20 swing\n   A3 30s reverse crunch\nB) Work · 8 min\n   B1 8/8 hang DB snatch\n   B2 6 burpee
+LOCATION:Hardy. Wyższa Forma\, ul. Nyska 59\, Wrocław
+END:VEVENT
+BEGIN:VEVENT
+UID:hardy-20270104@hardy-sync
+DTSTAMP:20261229T143906Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+SUMMARY:🏋️ Hardy – BALANCE: ZDROWY KRĘGOSŁUP
+DESCRIPTION:🏋️ BALANCE – ZDROWY KRĘGOSŁUP (45 min)\nA) Mobilizacja · 10min\n   A1 Mięśnie pośladkowe\n   A2 Mięśnie kulszowo-goleniowe\n   A3 Zginacze bioder\n   A4 Odcinek piersiowy kręgosłupa\n   A5 Odcinek szyjny kręgosłupa\nB) Oddech · 5 min\n   B1 Nauka oddechu dolnożebrowego\n   B2 Aktywacja głębokich mięśni brzucha\nC) Wzmacnianie · 30min\n   C1 Mięśnie głębokie brzucha\n   C2 Mięśnie grzbietu\n   C3 Mięśnie pośladkowe\n   C4 Mięśnie stabilizujące staw ramienny\n   C5 Stabilizacja centralna
+LOCATION:Hardy. Wyższa Forma\, ul. Nyska 59\, Wrocław
+END:VEVENT
+BEGIN:VEVENT
+UID:hardy-20270105@hardy-sync
+DTSTAMP:20261229T143906Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:🏋️ Hardy – BALANCE: PILATES
+DESCRIPTION:🏋️ BALANCE – PILATES (45 min)\nA) Mobilizacja · 5-7 min\n   A1 Pobudzenie i mobilty całego ciała\nB) Oddech · 3 min\n   B1 Nauka oddechu dolnożebrowego\n   B2 Aktywacja głębokich mięśni brzucha\nC) Wzmacnianie · 35 min\n   C1 Budowanie świadomości ciała\n   C2 Wzmocnienie mięśni stabilizacyjnych\n   C3 Mobilizacja napiętych struktur\n   C4 Integracja ruchu z oddechem\n   C5 Wyciszenie i relaks
+LOCATION:Hardy. Wyższa Forma\, ul. Nyska 59\, Wrocław
+END:VEVENT
+BEGIN:VEVENT
+UID:hardy-20270107@hardy-sync
+DTSTAMP:20261229T143906Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+SUMMARY:🏋️ Hardy – BALANCE: POWER FLOW\, ZDROWY KRĘGOSŁUP
+DESCRIPTION:🏋️ BALANCE – POWER FLOW (45 min)\nA) Mobilizacja · 5min\n   A1 Pobudzenie i mobilty całego ciała\nB) Rundy · 35min\n   B1 Dynamiczne sekwencje ruchowe\n   B2 Płynne przejścia między pozycjami\n   B3 Ćwiczenia poprawiające sprężystość\n   B4 Wielokierunkowe wzorce ruchowe\nC) Wyciszenie · 5min\n   C1 Ćwiczenia oddechowe / rollowanie\n\n🏋️ BALANCE – ZDROWY KRĘGOSŁUP (45 min)\nA) Mobilizacja · 10min\n   A1 Mięśnie pośladkowe\n   A2 Mięśnie kulszowo-goleniowe\n   A3 Zginacze bioder\n   A4 Odcinek piersiowy kręgosłupa\n   A5 Odcinek szyjny kręgosłupa\nB) Oddech · 5 min\n   B1 Nauka oddechu dolnożebrowego\n   B2 Aktywacja głębokich mięśni brzucha\nC) Wzmacnianie · 30min\n   C1 Mięśnie głębokie brzucha\n   C2 Mięśnie grzbietu\n   C3 Mięśnie pośladkowe\n   C4 Mięśnie stabilizujące staw ramienny\n   C5 Stabilizacja centralna
 LOCATION:Hardy. Wyższa Forma\, ul. Nyska 59\, Wrocław
 END:VEVENT
 END:VCALENDAR
